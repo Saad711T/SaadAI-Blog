@@ -542,13 +542,25 @@ title: "Blog"
 <img src="../blog/images/router1.png" width="300px" alt="image" />
 
 
+<hr>
+
+40.  [مراكز البيانات](blog/post35.6.qmd)
+
+<br>
+
+مركز البيانات من أهم الأشياء في عصرنا الحالي والتي يقوم عليها أسس وبنيان العديد من المجالات التقنية مثل الإنترنت والذكاء الاصطناعي.
+[..إكمال القراءة](blog/post35.6.qmd)
+
+<br>
+
+<img src="../blog/images/datacenters.jpg" width="300px" alt="image" />
 
 
 <hr>
 
 
 
-40.   [تطوير الويب](blog/post35.qmd)
+41.   [تطوير الويب](blog/post35.qmd)
 
 <br>
 
@@ -561,7 +573,7 @@ title: "Blog"
 
 <hr>
 
-41.    [مكتبة باي تورش : الجزء 1](blog/post40.qmd)
+42.    [مكتبة باي تورش : الجزء 1](blog/post40.qmd)
 
 <br>
 
@@ -574,7 +586,7 @@ title: "Blog"
 
 <hr>
 
-42.    [مكتبة باي تورش : الجزء 2](blog/post41.qmd)
+43.    [مكتبة باي تورش : الجزء 2](blog/post41.qmd)
 
 <br>
 
@@ -587,7 +599,7 @@ title: "Blog"
 
 <hr>
 
-43.    [الرؤية الحاسوبية](blog/post43.qmd)
+44.    [الرؤية الحاسوبية](blog/post43.qmd)
 
 <br>
 
@@ -600,7 +612,7 @@ title: "Blog"
 
 <hr>
 
-44.    [معالجة اللغة الطبيعية](blog/post45.qmd)
+45.    [معالجة اللغة الطبيعية](blog/post45.qmd)
 
 <br>
 
