@@ -414,6 +414,10 @@ title: "Blog"
 
 <br>
 
+<img src="../blog/images/cpu.jpg" width="300px" alt="image" />
+
+<hr>
+
 31.  [المعالج وكرت الشاشة في التدريب](blog/post26.9.qmd)
 
 <br>
